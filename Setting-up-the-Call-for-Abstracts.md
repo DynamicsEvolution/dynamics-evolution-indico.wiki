@@ -40,7 +40,10 @@ Our next step is to configure what a user will see when they are submitting an a
 <img width="600" alt="Screenshot 2023-09-14 at 9 22 49 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/e8b71e02-992b-4762-b205-347fa3377f4e">
 
 The pop-up contains a form with the following input fields:
-* **Announcement** - this text is displayed 
+* **Announcement** - this text is displayed in the "Call for Abstracts" page of the event website; see below for an example:
+
+<img width="800" alt="Screenshot 2023-09-14 at 9 48 57 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/1a641a61-c23a-4d83-85e9-66eb87ec6101">
+
 * **Multiple tracks** - if toggled "on", the submitter can choose more than one track to submit the abstract to.
 * **Require tracks** - if toggled "on", then the submitter *must* select at least one track for the abstract.
 * **Require contrib. type** - if toggled "on", the submitted must request either an oral or poster presentation.  (I have to see if "Both" can be option, or if we have to make this field optional, i.e., "off".)
