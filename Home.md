@@ -4,3 +4,4 @@
 
 ## Advanced
 * [[Modifying the front page]]
+* [[Configuring abstract submission]]
