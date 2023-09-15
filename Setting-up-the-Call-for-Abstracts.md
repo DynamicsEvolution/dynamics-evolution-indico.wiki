@@ -46,12 +46,31 @@ The pop-up contains a form with the following input fields:
 
 * **Multiple tracks** - if toggled "on", the submitter can choose more than one track to submit the abstract to.
 * **Require tracks** - if toggled "on", then the submitter *must* select at least one track for the abstract.
-* **Require contrib. type** - if toggled "on", the submitted must request either an oral or poster presentation.  (I have to see if "Both" can be option, or if we have to make this field optional, i.e., "off".)
+* **Require contrib. type** - if toggled "on", the submitted must request either an oral or poster presentation.  (We should set this to "off" so that users can indicate that they have no preference.)
 * **Allow attachments** - if "on", then the submitter can upload a file (e.g., Word or PDF) instead of entering text in the form.  I would prefer to not allow attachments so that we can store the plain text of abstracts.
 * **Allow speakers** - if "on", then the submitter can indicate which author will be presenting the abstract if it is accepted.  (I have to investigate what actually happens if this is set to "on".)
 * **Allow editing** - this drop-down is used to specify who has permission to edit the abstract being submitted.  I think that for past meetings this has always been "Abstract submitted only".
 * **Contribution submitters** - this is used to specify who will be able to submit a "contribution" (e.g., proceedings) for accepted abstracts.  This is not something we do for this meeting, so I advise leaving this to its default setting ("speakers").
 * **Authorized submitters** - this is used to specify users or groups of users who always have to ability to submit abstracts, even when the call for abstracts is closed.  (I'm not sure we'll need to use this feature.)
-* **Instructions** - this text will be displayed in a pop-up when the user is submitting a new abstract and clicks on the link to "read the submission instructions" (see below)
+* **Instructions** - this text will be displayed in a pop-up when the user is submitting a new abstract and clicks on the link to "read the submission instructions".  I copied the abstract submission instructions from past years:
 
 <img width="800" alt="Screenshot 2023-09-14 at 9 36 54 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/60b61814-9d1d-4b89-b2f8-1f2b35219907">
+
+
+## Contribution types
+
+Click on the "Contribution types" in the "Fields and types" panel.  A pop-up like the following will appear:
+
+<img width="401" alt="Screenshot 2023-09-14 at 9 53 45 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/79542d72-c154-44a4-86a7-1ab18015f94c">
+
+I already added "Oral" and "Poster" for contribution types.  If starting from scratch, you can click on the "New contribution type" button to bring up another menu, and enter a Name and Description for this new type of contribution.
+
+## Abstract fields
+
+Click on the "Abstract fields" button to bring up this pop-up:
+
+<img width="260" alt="Screenshot 2023-09-14 at 9 57 31 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/3ab3081b-e30c-47ff-9698-53f5a4947701">
+
+"Abstracts content" is the default field and cannot be removed.  Without adding any new fields, the abstract submission form will look like this:
+
+<img width="714" alt="Screenshot 2023-09-14 at 10 06 34 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/9650b395-a33f-479e-9be2-b208a7e4eb2c">
