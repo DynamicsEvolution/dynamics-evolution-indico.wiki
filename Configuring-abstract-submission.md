@@ -74,3 +74,20 @@ Click on the "Abstract fields" button to bring up this pop-up:
 "Abstracts content" is the default field and cannot be removed.  Without adding any new fields, the abstract submission form will look like this:
 
 <img width="714" alt="Screenshot 2023-09-14 at 10 06 34 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/9650b395-a33f-479e-9be2-b208a7e4eb2c">
+
+
+## Managing submitted abstracts
+
+With the current settings, I switched to the user "display view" and then filled out and submitted an abstract by clicking on the "Submit new abstract" button.  Upon submitting the abstract, I was returned to the event page with an announcement at the top of the page:
+
+<img width="800" alt="Screenshot 2023-09-14 at 10 13 03 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/993287ed-12c8-412b-835d-d8815c93f637">
+
+Note also that there is now a list titled "My Abstracts" at the bottom of this page, with one entry - the abstract that I just submitted.
+
+If we switch back to the Management area and open the "Call for Abstracts" interface, we see that the number of abstracts has been updated:
+
+<img width="600" alt="Screenshot 2023-09-14 at 10 13 26 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/b8489b62-bc00-45e2-bd0e-e1abde8b984e">
+
+Clicking on this "Manage" button takes us to a list of abstracts in the database:
+
+<img width="800" alt="Screenshot 2023-09-14 at 10 14 10 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/7ecb039e-0102-4c42-bf0e-94746e92d41c">
