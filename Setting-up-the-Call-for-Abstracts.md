@@ -39,3 +39,16 @@ Our next step is to configure what a user will see when they are submitting an a
 
 <img width="600" alt="Screenshot 2023-09-14 at 9 22 49 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/e8b71e02-992b-4762-b205-347fa3377f4e">
 
+The pop-up contains a form with the following input fields:
+* **Announcement** - this text is displayed 
+* **Multiple tracks** - if toggled "on", the submitter can choose more than one track to submit the abstract to.
+* **Require tracks** - if toggled "on", then the submitter *must* select at least one track for the abstract.
+* **Require contrib. type** - if toggled "on", the submitted must request either an oral or poster presentation.  (I have to see if "Both" can be option, or if we have to make this field optional, i.e., "off".)
+* **Allow attachments** - if "on", then the submitter can upload a file (e.g., Word or PDF) instead of entering text in the form.  I would prefer to not allow attachments so that we can store the plain text of abstracts.
+* **Allow speakers** - if "on", then the submitter can indicate which author will be presenting the abstract if it is accepted.  (I have to investigate what actually happens if this is set to "on".)
+* **Allow editing** - this drop-down is used to specify who has permission to edit the abstract being submitted.  I think that for past meetings this has always been "Abstract submitted only".
+* **Contribution submitters** - this is used to specify who will be able to submit a "contribution" (e.g., proceedings) for accepted abstracts.  This is not something we do for this meeting, so I advise leaving this to its default setting ("speakers").
+* **Authorized submitters** - this is used to specify users or groups of users who always have to ability to submit abstracts, even when the call for abstracts is closed.  (I'm not sure we'll need to use this feature.)
+* **Instructions** - this text will be displayed in a pop-up when the user is submitting a new abstract and clicks on the link to "read the submission instructions" (see below)
+
+<img width="800" alt="Screenshot 2023-09-14 at 9 36 54 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/60b61814-9d1d-4b89-b2f8-1f2b35219907">
