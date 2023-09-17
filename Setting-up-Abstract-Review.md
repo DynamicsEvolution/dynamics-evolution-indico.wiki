@@ -25,3 +25,15 @@ Next, let's do a search for Jeff.  I enter "J" in the **Family name** search fie
 Clicking on this entry in the list switches the plus sign to a green check mark, and the count at the top of the pop-up has increased to "2":
 
 <img width="500" alt="Screenshot 2023-09-17 at 2 22 53 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/e54e5022-c299-4b16-9139-60fa1f5b6b4f">
+
+Click on the "Confirm" button to finish.  We are returned to the previous pop-up, that has been updated with new entries:
+
+<img width="500" alt="Screenshot 2023-09-17 at 2 26 04 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/57905677-851e-4d7c-ad2b-f0d40f76a2a0">
+
+Note both users have been assigned "Reviewer" roles by default.  
+
+* A **Reviewer** is a user who can provide an assessment of abstracts in the track(s) they have been assigned to.  They cannot read the assessments provided by other reviewers.
+* A **Convener** is a user who can read *all* assessments written by reviewers --- they are responsible for the decision to accept or reject an abstract based on the reviews.
+
+<img width="400" alt="Screenshot 2023-09-17 at 4 10 08 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/f315fb71-4b73-4449-af26-e5e4acb6df66">
+
