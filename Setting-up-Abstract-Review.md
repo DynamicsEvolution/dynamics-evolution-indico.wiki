@@ -77,6 +77,13 @@ The last button in the "Reviewing" panel is "Questions".
 
 <img width="250" alt="Screenshot 2023-09-17 at 4 36 53 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/296b4247-426a-4d68-9eba-6ac2150c598c">
 
+Here, we have the ability to add review questions in one of three formats:
+1. Rating
+2. Yes/No
+3. Text
+
+It is not apparent how these will be displayed in the reviewer form, so let's skip ahead to simulating the review process and see what the default form looks like before we think about adding questions.
+
 
 ## Settings in action
 
