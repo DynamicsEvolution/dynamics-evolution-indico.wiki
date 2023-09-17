@@ -37,3 +37,76 @@ Note both users have been assigned "Reviewer" roles by default.
 
 <img width="400" alt="Screenshot 2023-09-17 at 4 10 08 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/f315fb71-4b73-4449-af26-e5e4acb6df66">
 
+We can also assign Reviewers and Conveners to specific Tracks.  This is useful for limiting reviewers with specific expertise to abstracts that have been assigned to a particular track.
+
+Once you're done assigning roles, click on the "Save" button to store your settings and return to the Management page.
+
+
+## Configure abstract reviewing
+
+Next, we'l click on the "Settings" button in the "Reviewing" panel.  This brings up the following pop-up:
+
+<img width="500" alt="Screenshot 2023-09-17 at 4 15 42 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/c9a325c8-5700-4543-8d79-8cbae68b1f92">
+
+This pop-up has the following controls:
+
+* **Scale (from)** - the minimum numerical score that can be assigned to an abstract (**note** a smaller number does not necessarily mean a worse score!)
+
+* **Scale (to)** - the maximum numerical score that can be assigned to an abstract (**note** a larger number does not necessarily mean a better score!)
+
+* **Allow track conveners to judge** - if toggled "on", then any users with a "Convener" role in this Track can decide to accept or reject abstracts.
+
+* **Allow conveners to change tracks** - if toggled "on", then any users with a "Convener" role in this Track can reassign an abstract to another Track.
+
+* **Allow contributors in comments** - if toggled "on", then any user who has submitted an abstract to this Track, and any user listed as an author on an abstract submitted to the Track, can comment on any other submitted abstract in the Track.  (We will probably leave this "off"!)
+
+* **Comment notifications** - if toggled "on", then abstract authors will receive an e-mail notification when their abstract has been reviewed (comments are posted).  (We will probably leave this "off".)
+
+* **Reviewing Instructions** - any text entered in this box will be displayed to users with a **Reviewer** role.
+
+* **Judgement Instructions** - any text entered in this box will be displayed to users with a **Convener** role.
+
+The abstract scoring system we've used in the past for Dynamics is on a scale of 1 to 5, with 1 being the highest (i.e., oral presentation), and 5 being the lowest (no presentation). 
+
+When you are done with this form, hit the "Save" button at the bottom of the pop-up to store your inputs and dismiss the pop-up.
+
+
+## Configure abstract reviewing questions
+
+The last button in the "Reviewing" panel is "Questions".  
+
+<img width="250" alt="Screenshot 2023-09-17 at 4 36 53 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/296b4247-426a-4d68-9eba-6ac2150c598c">
+
+
+## Settings in action
+
+Now that my user account has a "Reviewer" role, the menu that I see for the event has changed - there is now a new link for "Reviewing Area":
+
+<img width="500" alt="268527162-a7758904-1252-46f1-aa31-ae4d5e83dab5" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/3fcd7e93-7013-4430-b199-168ef789f7b5">
+
+When I enter the Reviewing Area, I see the one Track that I have both Reviewer and Convener roles on, "Software, tools & methods".  The other Track ("Genomics...") is not displayed to me.
+
+<img width="700" alt="Screenshot 2023-09-17 at 4 42 37 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/d5185810-2edf-4569-8b3e-c1d7ddaeb8fd">
+
+Clicking on this Track brings up a list of Abstracts:
+
+<img width="700" alt="Screenshot 2023-09-17 at 4 45 05 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/ecdf510a-2116-4146-9dc2-5ddcffb75f55">
+
+Clicking on the one Abstract in the list brings up a more detailed interface:
+
+<img width="700" alt="Screenshot 2023-09-17 at 4 46 54 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/792d3953-4bde-4ef9-a967-6ddc114a7fe6">
+
+* The title of the abstract ("This is a test abstract") is displayed at the top.
+* The body of the abstract ("We did some things and it was great.") is displayed in a box below the title.
+* As the submitting User, I have the ability to write comments on the abstract that are visible to (1) only Judges, (2) to Conveners and Judges, or (3) to Reviewers, Conveners and Judges.  
+* Because I have the "Reviewer" role, I can click on the "Review" button, which creates a special comment:
+
+<img width="600" alt="Screenshot 2023-09-17 at 4 52 04 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/47b3a839-2fb8-4cfa-844d-51dd9abf3cd8">
+
+Clicking on the "reviewing instructions" link brings up the text that we configured earlier:
+
+<img width="795" alt="Screenshot 2023-09-17 at 4 52 22 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/58ac8ae8-a4ec-492b-84f7-63d36eda1fdf">
+
+Since I did not add any Review Questions, the review box contains only a drop-down to "Propose an action..." (Accept, Reject, Change track, Mark as duplicate, or Merge) and a comment box.  
+
+<img width="700" alt="Screenshot 2023-09-17 at 4 54 26 PM" src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/44608315-df39-4007-9452-16ad3dbbf53c">
