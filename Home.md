@@ -5,3 +5,4 @@
 ## Advanced
 * [[Modifying the front page]]
 * [[Configuring abstract submission]]
+* [[Setting up Abstract Review]]
