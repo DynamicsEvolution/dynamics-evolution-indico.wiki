@@ -18,3 +18,14 @@ You can only create one user account for a given e-mail address.  In other words
 
    Click on the "create one here" link to create a new user account.
 
+4. This will take you to page where you need to enter your e-mail address.  You will then need to complete a [CAPTCHA]() verification (this reduces the risk of bots generating fake accounts on the website).
+
+   <img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/a1ceb6b3-77a4-47b6-ba00-dec5c4412538" width=500/>
+
+   When you have completed both tasks, press the "Send me a verification e-mail" button.
+
+5. You should receive an e-mail from the Indico system that looks something like this (I've redacted the e-mail address and URL token):
+   
+   <img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/a40e9257-141c-4729-8992-d54e6e276b8d" width=800/>
+
+   Click on the `dynamicsevolution.org/register` URL to complete the registration process.
