@@ -28,4 +28,6 @@ You can only create one user account for a given e-mail address.  In other words
    
    <img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/a40e9257-141c-4729-8992-d54e6e276b8d" width=800/>
 
-   Click on the `dynamicsevolution.org/register` URL to complete the registration process.
+   Click on the `dynamicsevolution.org/register` URL to move to the last step of the registration process.  (Please note that this e-mail may end up in your spam folder!)
+
+6. Following the above URL will take you to a page on the Indico site where you can complete your User Profile, including your name, affiliation, username and password.  This entire process will take place over a securely encrypted HTTPS connection.  Even so, you may prefer to use a [browser-generated password](https://support.google.com/chrome/answer/7570435?hl=en&co=GENIE.Platform%3DDesktop) to minimize any risk.
