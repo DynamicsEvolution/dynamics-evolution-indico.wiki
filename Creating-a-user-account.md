@@ -4,6 +4,8 @@ Our Indico website is located at https://dynamicsevolution.org.  The annual Dyna
 
 You can only create one user account for a given e-mail address.  In other words, every user is uniquely identified by their e-mail.
 
+> :warning: We are currently having issues registering user accounts with Gmail e-mail addresses, because network policies at the institution hosting our webserver prevent automated e-mails from the Indico system from being transmitted to these accounts.  If you must use a Gmail account, please contact me so that I can manually configure your account in the Indico database.
+
 ## Instructions
 1. Open your web browser application and navigate to https://dynamicsevolution.org.  
 2. If you have not already created an account, you should see these buttons in the upper right-hand corner of the page:
