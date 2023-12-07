@@ -1,3 +1,4 @@
+## Navigating to the abstract reviewing area
 To review abstracts, you need to log into the conference Indico webpage.  If you have not created a user account yet, please follow [these instructions](Creating-a-user-account) to do so.  When your user account on the Indico system has been assigned a Reviewer role, then you should see the **Reviewing Area** item in the sidebar menu when you log into the event page:
 
 <img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/a0f1dc7f-0876-4a11-ab08-7dce8273b6bf" width=200/>
@@ -10,6 +11,7 @@ Normally, you will have a Reviewer role for only one track.  Click on the name o
 
 <img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/b0f95321-6920-4b3d-9a50-7f21137a4fa9" width=600/>
 
+## Reviewing an abstract
 Click on an abstract title to see the full abstract submission:
 
 ![img_2158_720](https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/614af0cc-b99d-4bd0-ab10-515e67891251)
@@ -31,3 +33,7 @@ Directly under the submitting author comment field, there is an interface to add
 This is where you can make comments that you need to be visible to other users with reviewer-level access or higher.  Note that in Indico a "convener" is a user who decides whether to accept submitted abstracts for oral or poster presentation based on the feedback from reviewers.  A "judge" (event manager) is also able to accept or reject abstracts, and also has access to summary information at the end of the abstract submission cycle.
 
 > :warning: A Reviewer can only view their own reviews of abstracts.  A Convener can view all abstract reviews in their track.
+
+Otherwise, click on the **Review** button to the right of the comment box to begin your review.  If the user has requested more than one track, you will be prompted to select a track in which to make your review.
+ 
+<img href="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/90ad009e-e562-4e1f-8bb8-5b890f9bfa81" width=500/>
