@@ -35,5 +35,25 @@ This is where you can make comments that you need to be visible to other users w
 > :warning: A Reviewer can only view their own reviews of abstracts.  A Convener can view all abstract reviews in their track.
 
 Otherwise, click on the **Review** button to the right of the comment box to begin your review.  If the user has requested more than one track, you will be prompted to select a track in which to make your review.
- 
-<img href="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/90ad009e-e562-4e1f-8bb8-5b890f9bfa81" width=500/>
+
+<img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/8a184350-3085-45ec-beb8-071efbb06a44" width=700/>
+
+A review panel will now appear:
+
+<img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/b0dfdd1e-dff0-48b4-914c-4f596cd6bce1" width=700/>
+
+If this is your first time submitting a review, please review the **Reviewing Instructions** by clicking on the link at the top of the panel, which will cause this pop-up to appear:
+
+<img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/55481589-7a09-47fe-80e6-da30c947b326" width=600/>
+
+The review panel consists of the following components:
+* Score (1=highest, 5=lowest).  Use the sliding interface to select a value between 1 and 5 (see above screen capture for an example).
+* Propose an action.  You will be prompted to select one of the following options: 
+  * Accept.  You will be asked to propose a contribution type (Oral, Poster or Either).
+  * Reject.
+  * Change track.  You will be given a list of checkboxes for the remaining tracks to select from.  
+  * Mark as duplicate.  Use this when the abstract is clearly a duplicate of another abstract.  You will be asked for the title of the duplicate abstract.  Clicking on the "Enter an abstract title or #id" input will display a listing of submitted abstracts.
+  * Merge.  Instead of discarding the abstract as a duplicate, the records in the database will be merged.  You will be asked for the title of the duplicate abstract as above.
+* Leave a comment (visible only to conveners and judges).  You can use this text box input to provide detailed comments that will assist the track convener in deciding whether to reject the abstract or to accept it as an oral or poster presentation.
+
+When you have completed your review, press the "Submit review" button.
