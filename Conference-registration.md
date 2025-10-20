@@ -1,4 +1,4 @@
-This page provides step-by-step instructions for registering for a conference on the Indico system, including how to pay registration fees through PayPal.  I took screen captures of this process for our test site, so that you can see through entire process including payment.  (When I register for an upcoming conference, I will probably replace these captures with ones from my own registration.)  
+This page provides step-by-step instructions for registering for a conference on the Indico system, including how to pay registration fees through PayPal.  I took screen captures of this process for our test site, so that you can see through entire process including payment.  (When I register for an upcoming conference, I will probably replace these captures with ones from my own registration.)  In some cases I've redacted information that I don't want to plaster all over GitHub.
 
 1. Click on the *Registration* tab from the sidebar of the conference webpage to bring up the following page:
 
@@ -26,3 +26,22 @@ This page provides step-by-step instructions for registering for a conference on
 
    <img width="500" alt="image (3)" src="https://github.com/user-attachments/assets/1fbd864a-54a1-407f-aeae-2afe3e670969" />
 
+7. I filled out my credit card information and submitted the form to make the transaction.  This brings up the following confirmation page:
+
+   <img width="600" alt="image (2)" src="https://github.com/user-attachments/assets/1f81ac07-6b02-409d-9049-1855a01f42c9" />
+
+8. Click on the "Return to Merchant" button to navigate back to the Indico conference website.  There should be a couple of reassuring green banners indicating that your registration is now recorded as paid in our database:
+
+   <img width="600" alt="image (1)" src="https://github.com/user-attachments/assets/80e157d7-3d31-4c8b-a4fa-11c5294a4b29" />
+
+
+### Possible FAQs
+
+* "I've submitted a registration but I've changed my mind.  I have not made a payment yet, but I can't figure out how to cancel my registration."
+  * Please contact the conference organizers - we can withdraw the registration on your behalf.
+
+* "Can you take payments from XYZ country?"
+  * Please see this site for a list of countries supported by PayPal: https://www.paypal.com/ca/webapps/mpp/country-worldwide
+
+* "Why are you using PayPal this year?"
+  * While the conference was affiliated with UCSD, the site would use a third-party provider to handle registration and payments.  We no longer have this affiliation.  Fortunately, the [Indico](https://getindico.io/) conference management system already has the functionality to handle registration and payment, and PayPal integration is provided by an [open-source plug-in](https://pypi.org/project/indico-plugin-payment-paypal/).
