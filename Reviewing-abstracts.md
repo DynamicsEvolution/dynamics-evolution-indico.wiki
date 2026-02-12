@@ -47,7 +47,7 @@ If this is your first time submitting a review, please review the **Reviewing In
 <img src="https://github.com/ArtPoon/dynamics-evolution-indico/assets/1109328/55481589-7a09-47fe-80e6-da30c947b326" width=800/>
 
 The review panel consists of the following components:
-* Score (1=highest, 5=lowest).  Use the sliding interface to select a value between 1 and 5 (see above screen capture for an example).
+* Score (1=lowest, 20=highest).  Use the sliding interface to select a value between 1 and 20 (note above screen capture has an outdated scale).
 * Propose an action.  You will be prompted to select one of the following options: 
   * Accept.  You will be asked to propose a contribution type (Oral, Poster or Either).
   * Reject.
